@@ -1,0 +1,15 @@
+services:
+  server:
+    image: chromadb/chroma
+    volumes:
+      - chroma_data:/data
+    ports:
+      - 8000:8000
+    networks:
+        - internal
+
+networks:
+  internal:
+
+volumes:
+  chroma_data:
