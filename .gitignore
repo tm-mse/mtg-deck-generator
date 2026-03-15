@@ -1,2 +1,4 @@
 *.json
 .venv
+./*.parquet
+chroma_mtg/
